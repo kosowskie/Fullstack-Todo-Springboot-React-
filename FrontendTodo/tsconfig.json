@@ -3,5 +3,17 @@
   "references": [
     { "path": "./tsconfig.app.json" },
     { "path": "./tsconfig.node.json" }
-  ]
+  ],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@constants/*": ["src/components/constants/*"],
+      "@items/*": ["src/components/items/*"],
+      "@models/*": ["src/components/models/*"],
+      "@panels/*": ["src/components/panels/*"],
+      "@services/*": ["src/components/services/*"],
+      "@styles/*": ["src/components/styles/*"]
+    }
+  }
 }

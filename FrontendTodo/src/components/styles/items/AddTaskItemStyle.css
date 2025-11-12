@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.add-task-wrapper {
+    @apply flex justify-center mt-4;
+}
+
+.add-task-button {
+    @apply bg-blue-500 text-white px-4 py-2 rounded-2xl shadow hover:bg-blue-600 transition;
+}
