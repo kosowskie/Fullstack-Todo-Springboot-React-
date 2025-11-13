@@ -8,12 +8,13 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
+@CrossOrigin(origins = "http://localhost:5173")
 @RequestMapping("/api/tasks")
 public class TaskController {
     @Autowired
     private TaskService taskService;
 
-    @GetMapping("api/tasks")
+    @GetMapping
     public List<Task> getTasks(){
         return taskService.getTasks();
     }
