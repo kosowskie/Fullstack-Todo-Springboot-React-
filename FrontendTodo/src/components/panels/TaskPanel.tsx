@@ -17,9 +17,11 @@ const TaskPanel: React.FC = () => {
         })();
     }, []);
 
-    const handleAddTask = (name: string) => {
-        const newTask = TaskService.addTask(name);
-        setTasks(prev => [...prev, newTask]);
+    const handleAddTask = async (name: string) => {
+        const newTask = await TaskService.addTask(name);
+        if (newTask) {
+            setTasks((prev) => [...prev, newTask]);
+        }
     };
 
     return (
