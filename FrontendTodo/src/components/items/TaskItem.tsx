@@ -1,16 +1,16 @@
 import React from "react";
-
-import type {TaskResponse} from "@models/responses/TaskResponse";
+import type { TaskResponse } from "@models/responses/TaskResponse";
 
 import "@styles/items/TaskItemStyle.css";
 
-type TaskItemProps = {
+interface TaskItemProps {
     task: TaskResponse;
-};
+    onClick: () => void;
+}
 
-const TaskItem: React.FC<TaskItemProps> = ({ task }) => {
+const TaskItem: React.FC<TaskItemProps> = ({ task, onClick }) => {
     return (
-        <button className="task-item">
+        <button className="task-item" onClick={onClick}>
             {task.name}
         </button>
     );
