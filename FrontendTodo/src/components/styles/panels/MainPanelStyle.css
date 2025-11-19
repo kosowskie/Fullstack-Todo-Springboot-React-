@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.main-panel {
+    @apply relative w-screen h-screen overflow-hidden;
+}
+
+.main-background {
+    @apply absolute inset-0 bg-cover bg-center;
+}
+
+.main-content {
+    @apply relative z-10 flex justify-center items-center gap-16 h-full px-8;
+}
