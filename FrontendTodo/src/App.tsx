@@ -1,9 +1,9 @@
-import TaskPanel from "@panels/TaskPanel";
+import MainPanel from "@panels/MainPanel";
 
 function App() {
     return (
         <div className="flex justify-center items-center min-h-screen bg-gray-100">
-            <TaskPanel />
+            <MainPanel />
         </div>
     );
 }

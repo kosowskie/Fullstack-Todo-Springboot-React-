@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-
 import TaskService from "@services/TaskService";
 import TaskItem from "@items/TaskItem";
 import AddTaskItem from "@items/AddTaskItem";
@@ -31,17 +30,13 @@ const TaskPanel: React.FC = () => {
             <h1 className="task-panel-title">Fullstack Todo</h1>
 
             <div className="task-list">
-                {tasks.length === 0 ? (
-                    <p className="text-gray-400 text-center">No tasks</p>
-                ) : (
-                    tasks.map(task => (
-                        <TaskItem
-                            key={task.key}
-                            task={task}
-                            onClick={() => setSelectedTask(task)}
-                        />
-                    ))
-                )}
+                {tasks.map(task => (
+                    <TaskItem
+                        key={task.key}
+                        task={task}
+                        onClick={() => setSelectedTask(task)}
+                    />
+                ))}
             </div>
 
             <AddTaskItem onAdd={handleAddTask} />
@@ -49,7 +44,6 @@ const TaskPanel: React.FC = () => {
             <TaskDetailsPanel
                 task={selectedTask}
                 onClose={() => setSelectedTask(null)}
-                onDelete={() => console.log("placeholder delete")}
             />
         </div>
     );

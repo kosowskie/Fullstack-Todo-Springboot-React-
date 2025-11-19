@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+.weather-panel {
+    @apply bg-black/80 text-white rounded-xl w-64 h-full p-4 flex flex-col justify-center items-center text-center;
+}
+
+.weather-title {
+    @apply text-xl font-bold mb-2;
+}
+
+.weather-icon {
+    @apply w-20 mx-auto;
+}
+
+.weather-temp {
+    @apply text-4xl font-bold;
+}
+
+.weather-feels {
+    @apply text-gray-400 text-2xl;
+}
+
+.weather-loading {
+    @apply text-white text-center;
+}
+
+.weather-future-row {
+    @apply grid grid-cols-2 gap-4 mt-6 w-full;
+}
+
+.weather-current-box {
+    @apply bg-white/10 rounded-lg p-12 mb-4 flex flex-col items-center;
+}

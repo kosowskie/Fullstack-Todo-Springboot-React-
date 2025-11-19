@@ -1,8 +1,7 @@
 @import "tailwindcss";
 
 .task-panel {
-    @apply flex flex-col items-center bg-gray-50 border border-gray-200 rounded-2xl shadow-lg p-6 w-[400px] max-h-[80vh] overflow-y-auto;
-    @apply mx-auto mt-12;
+    @apply flex flex-col justify-between bg-black/95 text-white rounded-xl shadow-lg p-6 w-96 h-full;
 }
 
 .task-panel-title {
@@ -10,5 +9,14 @@
 }
 
 .task-list {
-    @apply w-full flex flex-col gap-2;
+    @apply flex-1 overflow-y-auto pr-2 space-y-3;
+}
+
+.task-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.task-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
 }

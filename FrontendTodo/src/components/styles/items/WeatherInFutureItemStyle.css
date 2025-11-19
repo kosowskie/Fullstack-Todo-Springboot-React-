@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.weather-future-item {
+    @apply flex flex-col items-center bg-white/10 rounded-lg p-2 w-full text-white;
+}
+
+.weather-future-label {
+    @apply text-sm font-semibold mb-1;
+}
+
+.weather-future-icon {
+    @apply w-10 h-10 mb-1;
+}
+
+.weather-future-temp {
+    @apply text-lg font-bold;
+}

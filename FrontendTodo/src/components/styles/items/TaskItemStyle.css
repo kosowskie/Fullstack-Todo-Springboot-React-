@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
 .task-item {
-    @apply w-full text-left px-4 py-2 bg-white rounded-lg shadow hover:bg-gray-100 transition;
+    @apply w-full px-4 py-2 bg-white/10 text-white rounded-md transition duration-200;
+}
+
+.task-item:hover {
+    @apply cursor-pointer bg-white/20;
 }
